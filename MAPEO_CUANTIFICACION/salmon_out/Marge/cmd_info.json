@@ -1,0 +1,14 @@
+{
+  "salmon_version": "2.13.0",
+  "index": "salmon_index",
+  "libType": "A",
+  "output": "salmon_out/Marge",
+  "mates1": [],
+  "mates2": [],
+  "unmatedReads": [
+    "MargeSimpson-FTO_R1.fastq",
+    "MargeSimpson-FTO_R2.fastq"
+  ],
+  "threads": 4,
+  "sketch": false
+}
