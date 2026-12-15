@@ -51,9 +51,8 @@ MAPEO/ALINEAMIENTO Y CUANTIFICACIÓN:
      ```
 3. RESULTADOS:
    3.1. MATRIZ
-                    ## OBESO 1 ##   ###### OBESO 2 #####
-           # gene    Abraham Homer  Marge   Patty   Selma
-         
+    #                   BESO 1           OBESO 2   
+    #        gene    Abraham Homer  Marge   Patty   Selma
           # ADCY3   64      64      64      64      63   
           # AGRP    64      64      62      63      64
           # ANKRD27 64      63      64      64      64
