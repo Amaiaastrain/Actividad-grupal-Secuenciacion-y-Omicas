@@ -51,46 +51,46 @@ MAPEO/ALINEAMIENTO Y CUANTIFICACIÓN:
      ```
 3. RESULTADOS:
    3.1. MATRIZ
-             ## OBESO 1 ##   ###### OBESO 2 #####
-    # gene    Abraham Homer   Marge   Patty   Selma
-   
-    # ADCY3   64      64      64      64      63   
-    # AGRP    64      64      62      63      64
-    # ANKRD27 64      63      64      64      64
-    # ANO4    63      64      64      63      64
-    # BDNF    64      64      64      64      64
-    # BLTP1   64      64      64      64      64
-    # CADM1   64      64      64      64      64
-    # CADM2   64      64      64      64      64
-    # CALCR   63      64      64      64      64
-    # CNR1    96      96      96      96      94
-    # CREBRF  64      64      64      64      64
-    # DPP9    64      64      64      64      64
-    # FTO     64      64      112     112     112  # Obeso 2+
-    # GIPR    63      64      64      64      64
-    # GPR151  90      95      96      96      96
-    # GPR75   64      64      62      64      64
-    # KIAA0586 64      64      64      64      64
-    # KSR2    96      95      96      96      96
-    # LEP     64      64      64      64      64
-    # LEPR    111     112     32      16      32  # Obeso 2-
-    # MC4R    16      16      109     111     112 # Obeso 2+
-    # MRAP2   64      64      64      64      63
-    # NRP1    63      64      64      63      64
-    # NRP2    64      64      64      64      64
-    # NTRK2   64      64      64      64      64
-    # PCSK1   110     110     64      64      64 # Obeso 2-
-    # PDE3B   64      64      64      63      64
-    # PHIP    64      64      64      64      64
-    # POMC    109     111     64      64      64 # Obeso 2- 
-    # PPARG   63      64      64      64      64
-    # ROBO1   64      64      64      64      64
-    # SH2B1   112     112     64      64      64 # Obeso 2-
-    # SIM1    64      64      112     112     112 # Obeso 2+
-    # SPARC   64      64      64      64      64
-    # TMEM18  64      64      64      64      64
-    # UBR2    96      96      168     168     168  # Obeso 2+
-    # UHMK1   64      64      64      64      64
+                    ## OBESO 1 ##   ###### OBESO 2 #####
+           # gene    Abraham Homer  Marge   Patty   Selma
+         
+          # ADCY3   64      64      64      64      63   
+          # AGRP    64      64      62      63      64
+          # ANKRD27 64      63      64      64      64
+          # ANO4    63      64      64      63      64
+          # BDNF    64      64      64      64      64
+          # BLTP1   64      64      64      64      64
+          # CADM1   64      64      64      64      64
+          # CADM2   64      64      64      64      64
+          # CALCR   63      64      64      64      64
+          # CNR1    96      96      96      96      94
+          # CREBRF  64      64      64      64      64
+          # DPP9    64      64      64      64      64
+          # FTO     64      64      112     112     112  # Obeso 2+
+          # GIPR    63      64      64      64      64
+          # GPR151  90      95      96      96      96
+          # GPR75   64      64      62      64      64
+          # KIAA0586 64      64      64      64      64
+          # KSR2    96      95      96      96      96
+          # LEP     64      64      64      64      64
+          # LEPR    111     112     32      16      32  # Obeso 2-
+          # MC4R    16      16      109     111     112 # Obeso 2+
+          # MRAP2   64      64      64      64      63
+          # NRP1    63      64      64      63      64
+          # NRP2    64      64      64      64      64
+          # NTRK2   64      64      64      64      64
+          # PCSK1   110     110     64      64      64 # Obeso 2-
+          # PDE3B   64      64      64      63      64
+          # PHIP    64      64      64      64      64
+          # POMC    109     111     64      64      64 # Obeso 2- 
+          # PPARG   63      64      64      64      64
+          # ROBO1   64      64      64      64      64
+          # SH2B1   112     112     64      64      64 # Obeso 2-
+          # SIM1    64      64      112     112     112 # Obeso 2+
+          # SPARC   64      64      64      64      64
+          # TMEM18  64      64      64      64      64
+          # UBR2    96      96      168     168     168  # Obeso 2+
+          # UHMK1   64      64      64      64      64
 
   3.2. IDENTIFICACIÓN DE GENES DISTINTIVOS:
   A contniación se muestra un análsis preeliminar, al que todavía no se le han aplicado métodos estadísticos.
