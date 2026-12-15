@@ -12,7 +12,7 @@ DESCRIPCIÓN:
    5. Interpretación de perfiles de expresión en función del fenotipo o condición.
    6. Representación los resultados en un póster científico.
 
-1. DESCRIPCIÓN
+ 1. DESCRIPCIÓN
 
    Este docuemnto resume las actividades llevadas a cabo por el grupo 20 en el desarrollo de la actividad grupal de la asignatura secuenciación y ómicas.
 
@@ -53,27 +53,43 @@ DESCRIPCIÓN:
       Se ha ejecutado desde conda empleando el siguiente código:
        
        ## Creación del entorno de control de calidad (qc): fastqc multiqc fastp
-       (base) amaia_astrain@Amaia:~$ conda create -n qc -c conda-forge -c bioconda fastqc multiqc fastp
-       (base) amaia_astrain@Amaia:~$ conda activate qc
-       (qc) amaia_astrain@Amaia:~$
-       
+       ```bash
+       conda create -n qc -c conda-forge -c bioconda fastqc multiqc fastp
+       conda activate qc 
+       ```
        ## Creación directorio de trabajo:
-       (qc) amaia_astrain@Amaia:~$ mkdir -p ~/actividad_grupal # En ese directorio se guardan las secuencias fastqc
-       (qc) amaia_astrain@Amaia:~$ cd ~/actividad_grupal # Copiar las secuencias fastaqc
-       (qc) amaia_astrain@Amaia:~/actividad_grupal$ ls # Verificar el contenido del directorio
-            AbrahamSimpson-FTO_R1.fastq   HomerSimpson-GIPR_R2.fastq  PattyBouvier-FTO_R1.fastq  SelmaBouvier-FTO_R2.fastq
-            AbrahamSimpson-GIPR_R2.fastq  MargeSimpson-FTO_R1.fastq   PattyBouvier-FTO_R2.fastq
-            HomerSimpson-FTO_R1.fastq     MargeSimpson-FTO_R2.fastq   SelmaBouvier-FTO_R1.fastq
-            
+       ```bash
+        mkdir -p ~/actividad_grupal # En ese directorio se guardan las secuencias fastqc
+       cd ~/actividad_grupal # Copiar las secuencias fastaqc
+       ls # Verificar el contenido del directorio
+       # AbrahamSimpson-FTO_R1.fastq   HomerSimpson-GIPR_R2.fastq  PattyBouvier-FTO_R1.fastq  SelmaBouvier-FTO_R2.fastq
+       # AbrahamSimpson-GIPR_R2.fastq  MargeSimpson-FTO_R1.fastq   PattyBouvier-FTO_R2.fastq
+       # HomerSimpson-FTO_R1.fastq     MargeSimpson-FTO_R2.fastq   SelmaBouvier-FTO_R1.fastq
+       ```
+       
        ## Ejecución de control de calidad
-       (qc) amaia_astrain@Amaia:~/actividad_grupal$ mkdir -p Quality/Raw
-       (qc) amaia_astrain@Amaia:~/actividad_grupal$ fastqc *.fastq --outdir Quality/Raw/ 
-       (qc) amaia_astrain@Amaia:~/actividad_grupal$ multiqc Quality/Raw -o Quality/Raw
-
+       ```bash
+        mkdir -p Quality/Raw # Creación carpeta de resultados
+        fastqc *.fastq --outdir Quality/Raw/ # Ejecución de QC con FastQC
+        multiqc Quality/Raw -o Quality/Raw # Ejecución QC con MultiQC
+        ```
+        
        4. Inerpretación:
        El control de calidad se realizó con FastQC y MultiQC. 
-       Las lecturas tiene una longitud de 151 pb y presentan una calidad media superior al umbral establecido Q30.
-       Presencia de adaptadores limitada.
+       Resultados FastQC:
+       - Cada secuencia tienen una longitud de 151 pb y se han realizado entorno a 1320 lecturas/secuencia.
+       - Calidad por base superior a Q35
+       - Calidad por secuencia superior a Q35
+       - Contenido GC: las graficas muestran una campana de gauss que se adapta a la linea de lo esperado. los picos se deben al bajo numero de lecturas 
+       - Número de adaptadores: muy limitado (0-2%)
+       
+       Resultados MultiQC:
+       - Las secuencias tienen una longitud de 151 pb
+       - Calidad por base: en todos los casos supera Q35, por lo que supera el umbral de calidad establecido (Q30)
+       - Número de adaptadores: muy limitado, inferior al 2%.
+       - Contenido GC: la gráfica muestra una campana de gauss centrada entorno a 42%. que la gráfica presente picos se debe al bajo número de muestras analizadas
+       
+      
        Se decide no aplicar filtrado.
             
        
