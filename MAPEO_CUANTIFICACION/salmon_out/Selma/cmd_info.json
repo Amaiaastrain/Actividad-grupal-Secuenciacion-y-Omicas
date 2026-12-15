@@ -1,0 +1,14 @@
+{
+  "salmon_version": "2.13.0",
+  "index": "salmon_index",
+  "libType": "A",
+  "output": "salmon_out/Selma",
+  "mates1": [],
+  "mates2": [],
+  "unmatedReads": [
+    "SelmaBouvier-FTO_R1.fastq",
+    "SelmaBouvier-FTO_R2.fastq"
+  ],
+  "threads": 4,
+  "sketch": false
+}
