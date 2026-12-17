@@ -8,8 +8,8 @@ El objetivo es visualizar las diferencias de expresión entre los dos grupos de 
 Para ello, se utilizan dos herramientas de representación en R: **EnhancedVolcano** y **ggplot2**.
 
 ## 2. CONTENIDO
-- **Datos (matrices).** Contiene las dos matrices de recuento utilizadas en el análisis ("matriz_counts_1.csv" y "matriz_counts_2.csv").
 - **Código R.** Contiene el script completo ("expresiondiferencial_volcanoplots.R"), que incluye tanto el análisis de expresión diferencial como la generación de los volcano plots. Es un único script que debe ejecutarse dos veces, una para cada matriz de recuentos.
+- **Datos (matrices).** Contiene las dos matrices de recuento utilizadas en el análisis ("matriz_counts_1.csv" y "matriz_counts_2.csv").
 - **Resultados.** Contiene los gráficos (.png) generados por el script. Se incluyen dos volcano plots para cada matriz, identificados como "matriz1" o "matriz2", según los datos utilizados.
 
 ## 3. VISUALIZACIÓN DE LOS RESULTADOS
