@@ -30,9 +30,11 @@ Actividad secuenciacion y omicas Grupo 20 Comparación obeso 1 y obeso 2
    
  3. CONTENIDO:
     
-  La información se organiza en los siguietes repositorios:
+  La información se organiza en las siguientes carpetas:
   - QC: ánalisis y resultados del control de calidad de las secuencias de partida mediante FastQC y MultiQC
   - Mapeo y cuantificación de las lecturas: pseudoalineamiento con el genoma de referencia y cuantificación de las lecuturas organizadas por genes mediante Salmon 2.13.0
+  - Expresión diferencial: análisis estadístico de la expresión génica mediante DESeq2 y edgeR, utilizando dos matrices de recuentos obtenidas con diferentes herramientas. Incluye la comparación de los resultados obtenidos mediante ambos métodos
+  - Visualización (Volcano plots): representación gráfica de los resultados de expresión diferencial mediante EnhancedVolcano y ggplot2, permitiendo identificar los genes sobreexpresados, infraexpresados y no significativos
 
       
 
