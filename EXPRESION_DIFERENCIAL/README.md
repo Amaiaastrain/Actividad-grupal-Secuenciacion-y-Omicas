@@ -6,7 +6,7 @@ El objetivo es identificar aquellos genes cuya expresión presenta diferencias e
 
 ## 2. CONTENIDO
 - **Datos (matrices).** Contiene las dos matrices de recuento de entrada ("matriz_counts_1.csv" y "matriz_counts_2.csv").
-- **Código R.** Contiene el script completo del análisis ("expresiondiferencial_volcanoplots.R"), en el que se incluye tanto el análisis de expresión diferencial como la visualización de los volcano plots. Es un único script que debe ejecutarse dos veces, una para cada matriz de recuentos.
+- **Código R.** Contiene el script completo del análisis ("expresiondiferencial_volcanoplots.R"), en el que se incluye tanto el análisis de expresión diferencial como la generación de los volcano plots. Es un único script que debe ejecutarse dos veces, una para cada matriz de recuentos.
 - **Resultados.** Contiene tablas (.csv) y gráficos (.png) generados por el script. Cada archivo termina en "matriz1" o "matriz2", según la matriz de la que procede.
 
 ## 3. ANÁLISIS DE EXPRESIÓN DIFERENCIAL
