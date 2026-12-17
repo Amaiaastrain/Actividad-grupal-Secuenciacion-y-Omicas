@@ -1,19 +1,26 @@
 # ACTIVIDAD 2: Comparación Obeso1 vs Obeso2
-# Apartado: Cuantificación 
-# Script 02 Parte 1
+# Apartado: Cuantificación
+# Script 02 parte 1
 # Responsable: Amanda 
 
-#===============================================================================
-# Contenido: diagnóstico y emparejamiento de las lecturas paired-end, cuantificación 
-# con Salmon y agregación a nivel de gen.
-#
-# Requisitos: los FASTQ originales en datos/fastq/. La cuantificación (sección 3)
-# se ejecuta en Google Colab; el resto del script se ejecuta en R.
-#===============================================================================
-  
+# Contenido: diagnóstico y emparejamiento de las lecturas paired-end, 
+# cuantificación con Salmon y agregación a nivel de gen.
+
+# Requisitos: en el directorio de trabajo debe estar creada la carpera datos 
+# con la misma estructura de subcarpetas que en el github. 
+# La cuantificación (sección 3) se ejecuta en Google Colab; el resto del script en R.
+
 # 1. Preparación de datos ------------------------------------------------------
 
 rm(list = ls())   # Limpiar entorno
+
+# Instalar BiocManager si no está instalado
+# if (!requireNamespace("BiocManager", quietly = TRUE)) {
+#   install.packages("BiocManager")
+# }
+
+# Instalar los paquetes de Bioconductor
+# BiocManager::install(c("tximport"), update = FALSE, ask = FALSE)
 
 # Cargar los paquetes necesarios:
 
@@ -25,7 +32,7 @@ dir_matrices <- "datos/matrices"
 dir_cuant    <- "resultados/cuantificacion"
 dir_salmon   <- "resultados/salmon_out_PE"
 
-for (d in c(dir_matrices, dir_cuant, dir_norm)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
+for (d in c(dir_matrices, dir_cuant)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
 
 # Cargar la anotación transcrito-gen y verificar que sus genes coinciden con los proporcionados.
 
