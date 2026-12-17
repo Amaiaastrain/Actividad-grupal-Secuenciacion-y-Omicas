@@ -14,7 +14,7 @@ El análisis se realiza en RStudio utilizando los paquetes ya mencionados DESeq2
 Se parte de dos matrices de recuentos, que contienen el número de lecturas asignadas a cada gen en las distintas muestras. No se utilizan las matrices normalizadas, ya que DESeq2 y edgeR normalizan internamente (mediana de cocientes y TMM, respectivamente). Los posibles valores decimales de las matrices se redondean a enteros.
 
 Hay que mencionar varios aspectos relevantes del análisis:
-- Para el **filtrado**, conservamos los genes con al menos 10 recuentos en al menos tres muestras.
+- Para el filtrado, conservamos los genes con al menos 10 recuentos en al menos tres muestras.
 - La variabilidad entre réplicas del mismo grupo es prácticamente nula. Por este motivo, para cada herramienta se ha realizado lo siguiente:
   - **DESeq2:** El ajuste de la curva de dispersión no es viable. Se han utilizado las dispersiones estimadas gen a gen y el test de Wald.
   - **edgeR:** Se ha llevado a cabo la normalización TMM y el test de razón de verosimilitud ("glmFit" y "glmLRT"), ya que el test quasi-likelihood no es fiable con tan poca variabilidad.
