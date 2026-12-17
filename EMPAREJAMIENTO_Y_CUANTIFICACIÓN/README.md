@@ -4,7 +4,7 @@
 
 Este archivo describe la verificación y el emparejamiento de los archivos FASTQ, la cuantificación de la expresión con Salmon, la obtención de la matriz de recuentos por gen y su comparación con la cuantificación inicial single-end, para la comparación **Obeso1** (Abraham y Homer) frente a **Obeso2** (Marge, Patty y Selma).
 
-El código completo está en `scripts/02_cuantificacion.R` (secciones 1 a 6).
+El código completo está en `script/02_cuantificacion.R` (secciones 1 a 6).
 
 ## 2. CUANTIFICACIÓN
 
