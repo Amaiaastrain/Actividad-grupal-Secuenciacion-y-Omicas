@@ -1,5 +1,5 @@
-# Actividad-Grupal-Secuenciacion-y-Omicas de Próxima Generación
-Grupo 20: Comparación obeso 1 y obeso 2
+# Actividad Grupal Secuenciacion y Ómicas de Próxima Generación
+## Grupo 20: Comparación Obeso 1 y Obeso 2
 
 1. DESCRIPCIÓN:
  
