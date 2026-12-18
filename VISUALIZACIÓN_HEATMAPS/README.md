@@ -1,13 +1,13 @@
-#**VISUALIZACIÓN DE LOS RESULTADOS: MAPA DE CALOR (HEATMAP)**
-##**1. DESCRIPCIÓN.**
+# **VISUALIZACIÓN DE LOS RESULTADOS: MAPA DE CALOR (HEATMAP)**
+## **1. DESCRIPCIÓN.**
 En este apartado se recoge el procedimiento seguido para representar gráficamente los resultados del análisis de expresión génica mediante un mapa de calor (hiatal), realizado a partir de la comparación entre los grupos Obeso1 y Obeso2.
 El objetivo principal es comparar de forma visual los patrones de expresión de los genes seleccionados en los distintos pacientes, permitiendo observar así, las diferencias entre cada grupo y detectar también posibles similitudes en su comportamiento.
 Para llevar a cabo la representación, se han utilizado los valores normalizados y el paquete pheatmap, para generar los mapas de calor y representar las relaciones entre los genes.
-##**2. CONTENIDO.** 
+## **2. CONTENIDO.** 
 - **Código R:** incluye el script utilizado para elaborar el mapa de calor, desde la carga de los datos normalizados hasta la selección de los genes, el escalado de los valores de expresión y la obtención del gráfico.
 - **Datos (matrices):** se utiliza el archivo “vsd_para_heatmap.rds”, el cual contiene los datos de expresión transformados mediante VST a partir del análisis realizado con DESeq2.
 - **Resultados:** incluye el mapa de calor generado en forma de gráfico, en el que se representan los patrones de expresión de los cuatro genes seleccionados para los pacientes de ambos grupos experimentales.
-##**3. VISUALIZACIÓN DE LOS RESULTADOS.**
+## **3. VISUALIZACIÓN DE LOS RESULTADOS.**
 La generación del mapa de calor se realiza en RStudio utilizando el paquete pheatmap, a partir de los datos normalizados previamente mediante DESeq2.
 En primer lugar, se cargan los datos de expresión génica que ya han sido normalizados mediante DESeq2. Después, se calcula cuánto varía la expresión de cada gen entre los pacientes y se eliminan aquellos que presentan una variación muy baja (varianza inferior a 0.05), para así, poder centrarnos en los genes que muestran diferencias más destacadas.
 A continuación, se seleccionan los 4 genes de interés identificados durante el análisis de expresión diferencial: *MC45,* *FTO,* *UBR2* y *LEPR*.
@@ -21,5 +21,5 @@ Cómo interpretar el mapa de calor
 - **Escala de colores:** el verde agua indica valores de expresión bajos, el blanco valores próximos a la media, y el amarillo indica valores de expresión altos.
 - **Z-score:** realizado mediante la función ‘scale’, permite ver si la expresión de cada gen es mayor o menos que su valor medio.
 - **Agrupamiento jerárquico:** agrupa los genes que tienen patrones de expresión similares.
-##**4. RESULTADOS.**
+## **4. RESULTADOS.**
 La representación gráfica permite observar de forma conjunta los patrones de expresión de los genes y comparar las variaciones entre los dos grupos. Además, permite observar las posibles similitudes y diferencias en la expresión génica.
