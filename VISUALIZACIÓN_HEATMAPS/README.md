@@ -36,7 +36,7 @@ La representación gráfica permite observar de forma conjunta los patrones de e
 
 *Fitura 3. Mapa de calor (heatmap) para la matriz1*
 
-<img width="948" height="518" alt="vsd" src="https://github.com/user-attachments/assets/4f999bd7-07d8-4ddb-90cb-fa452e7e7cd8" />
+<img width="862" height="520" alt="image" src="https://github.com/user-attachments/assets/3fd1571e-3b60-4b66-91c3-5c5b7378666a" />
 
 *Figura 4. Mapa de calor (heatmap) para los genes diferencialmente expresados*
 
