@@ -39,12 +39,28 @@ En ambos gráficos, el eje x representa el cambio de expresión (log2FoldChange)
 2. Al inicio del script, elegimos los datos con tres variables: "fuente" ("csv" o "rds"), "archivo" y "nombre_analisis".
 3. Reiniciamos la sesión de R, ejecutamos el script de principio a fin y repetimos el proceso para los otros dos conjuntos de datos, cambiando de nuevo esas tres variables. 
 
-## 4. INTERPRETACIÓN DE LOS RESULTADOS
-Los volcano plots permiten visualizar de forma conjunta la magnitud del cambio de expresión y la significación estadística de cada gen. 
+## 4. RESULTADOS
+Los volcano plots permiten visualizar de forma conjunta la magnitud del cambio de expresión (log2FC) y la significación estadística de cada gen (padj). Cada punto representa un gen, cuya posición depende de ambos parámetros. 
 
-Mantenemos el análisis de las dos matrices para comparar los resultados. Consideramos como análisis principal el de la matriz 2 con corrección por longitud, ya que las lecturas se emparejaron antes de cuantificar y se corrigió por la longitud efectiva de los genes.
-- **Matriz 2 con corrección por longitud.** Análisis principal.
-- **Matriz 2 sin corrección por longitud.**
-- **Matriz 1.**
+Mantenemos el análisis de las dos matrices para comparar los resultados. Consideramos como análisis principal el de la matriz 2 con corrección por longitud efectiva. Los gráficos correspondientes a los otros dos análisis permiten comparar visualmente los resultados obtenidos al utilizar distintas matrices y aplicar o no la corrección por longitud. 
 
-***COMPLETAR***
+Se incluyen a continuación los volcano plots generados con EnhancedVolcano. Las representaciones equivalentes obtenidas mediante ggplot2 están disponibles en la carpeta de Resultados. 
+
+### Matriz 2 con corrección por longitud (análisis principal).
+
+![Volcano plot de la matriz 2 con corrección por longitud](Resultados/volcano1_matriz2_con_longitud.png)
+
+*Figura 1. Volcano plot correspondiente al análisis de expresión diferencial de la matriz 2 (lecturas emparejadas) con corrección por longitud efectiva. Cada punto representa un gen y su posición refleja la magnitud del cambio de expresión y la significación estadística. Los genes representados en rojo cumplen ambos criterios de selección establecidos y los representados en azul cumplen únicamente el criterio de significación estadística (padj < 0.05). La línea discontinua de la izquierda marca el límite log2FC = -1, a partir del cual se consideran genes con menor expresión en Obeso2 respecto a Obeso1, mientras que la línea discontinua de la derecha marca el límite log2FC = +1, a partir del cual se consideran genes que presentan mayor expresión en Obeso2.*
+
+
+### Matriz 2 sin corrección por longitud.
+
+![Volcano plot de la matriz 2 sin corrección por longitud](Resultados/volcano1_matriz2_sin_longitud.png)
+
+*Figura 2. Volcano plot correspondiente al análisis de expresión diferencial de la matriz 2 (lecturas emparejadas) sin corrección por longitud efectiva. Cada punto representa un gen y su posición refleja la magnitud del cambio de expresión y la significación estadística. Los genes representados en rojo cumplen ambos criterios de selección establecidos y los representados en azul cumplen únicamente el criterio de significación estadística (padj < 0.05). La línea discontinua de la izquierda marca el límite log2FC = -1, a partir del cual se consideran genes con menor expresión en Obeso2 respecto a Obeso1, mientras que la línea discontinua de la derecha marca el límite log2FC = +1, a partir del cual se consideran genes que presentan mayor expresión en Obeso2.*
+
+### Matriz 1: lecturas cuantificadas individualmente.
+
+![Volcano plot de la matriz 1 con lecturas individuales](Resultados/volcano1_matriz1_individual.png)
+
+*Figura 3. Volcano plot correspondiente al análisis de expresión diferencial de la matriz 1 (lecturas individuales). Cada punto representa un gen y su posición refleja la magnitud del cambio de expresión y la significación estadística. Los genes representados en rojo cumplen ambos criterios de selección establecidos y los representados en azul cumplen únicamente el criterio de significación estadística (padj < 0.05). La línea discontinua de la izquierda marca el límite log2FC = -1, a partir del cual se consideran genes con menor expresión en Obeso2 respecto a Obeso1, mientras que la línea discontinua de la derecha marca el límite log2FC = +1, a partir del cual se consideran genes que presentan mayor expresión en Obeso2.*
