@@ -1,4 +1,4 @@
-# VISUALIZACIÓN DE LOS RESULTADOS: VOLCANO PLOTS:
+# VISUALIZACIÓN DE LOS RESULTADOS: VOLCANO PLOTS
 
 ## 1. DESCRIPCIÓN
 Este apartado contiene la información asociada a la representación gráfica mediante volcano plots de los resultados del análisis de expresión diferencial (Obeso2 frente a Obeso1) obtenidos con DESeq2 a partir de las matrices de recuentos analizadas.  
