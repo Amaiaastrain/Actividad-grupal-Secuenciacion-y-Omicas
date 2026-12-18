@@ -1,4 +1,4 @@
-# ANÁLISIS DE EXPRESIÓN DIFERENCIAL:
+# ANÁLISIS DE EXPRESIÓN DIFERENCIAL
 
 ## 1. DESCRIPCIÓN
 Este apartado contiene la información asociada al análisis de expresión diferencial de los genes a partir de dos matrices de recuentos obtenidas con la herramienta Salmon, con un procesamiento distinto de las lecturas: en la que se indica como **"matriz 1"** se cuantificaron en modo individual, y en la **"matriz 2"** se emparejaron previamente y se cuantificaron en modo pareado.  
