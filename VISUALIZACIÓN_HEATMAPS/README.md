@@ -16,10 +16,25 @@ El mapa de calor se genera utilizando una escala de colores que va desde un verd
 Además, se incorpora una anotación en la parte superior del gráfico para poder diferenciar a los pacientes del grupo Obeso1 y Obeso2 mediante colores específicos (naranja para el XXXXX, y morado para el XXXX).
 Por último, se agrupan los genes según sus patrones de expresión en tres grupos, mientras que los pacientes mantienen su orden original.
 Cómo interpretar el mapa de calor
-- **Filas:** representan los cuatro genes seleccionados (MC4R, FTO, UBR2 y LEPR).
+- **Filas:** representan los cuatro genes seleccionados (*MC4R*, *FTO*, *UBR2* y *LEPR*).
 - **Columnas:** corresponden a los distintos pacientes, separados en los grupos Obeso1 y Obeso2.
 - **Escala de colores:** el verde agua indica valores de expresión bajos, el blanco valores próximos a la media, y el amarillo indica valores de expresión altos.
 - **Z-score:** realizado mediante la función ‘scale’, permite ver si la expresión de cada gen es mayor o menos que su valor medio.
 - **Agrupamiento jerárquico:** agrupa los genes que tienen patrones de expresión similares.
 ## **4. RESULTADOS.**
 La representación gráfica permite observar de forma conjunta los patrones de expresión de los genes y comparar las variaciones entre los dos grupos. Además, permite observar las posibles similitudes y diferencias en la expresión génica.
+
+<img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/ef5dea82-25a0-4138-a0f6-f5fbad028c25" />
+*Figura 1. Mapa de calor (heatmap) para la matriz con corrección de longitud.*
+
+<img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/44603125-9e5f-4570-839c-890f9cc6490c" />
+*Figura 2. Mapa de calor (heatmap) para la matriz sin corrección de longitud*
+
+<img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/62d6b5c3-1513-4828-a8eb-58b3893cab26" />
+*Fitura 3. Mapa de calor (heatmap) para la matriz1*
+
+<img width="948" height="518" alt="vsd" src="https://github.com/user-attachments/assets/4f999bd7-07d8-4ddb-90cb-fa452e7e7cd8" />
+*Figura 4. Mapa de calor (heatmap) para los genes diferencialmente expresados*
+
+
+
