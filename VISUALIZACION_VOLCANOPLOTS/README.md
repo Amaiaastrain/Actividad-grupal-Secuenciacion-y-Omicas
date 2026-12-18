@@ -42,4 +42,9 @@ En ambos gráficos, el eje x representa el cambio de expresión (log2FoldChange)
 ## 4. INTERPRETACIÓN DE LOS RESULTADOS
 Los volcano plots permiten visualizar de forma conjunta la magnitud del cambio de expresión y la significación estadística de cada gen. 
 
+Mantenemos el análisis de las dos matrices para comparar los resultados. Consideramos como análisis principal el de la matriz 2 con corrección por longitud, ya que las lecturas se emparejaron antes de cuantificar y se corrigió por la longitud efectiva de los genes.
+- **Matriz 2 con corrección por longitud.** Análisis principal.
+- **Matriz 2 sin corrección por longitud.**
+- **Matriz 1.**
+
 ***COMPLETAR***
