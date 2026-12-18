@@ -25,15 +25,19 @@ Cómo interpretar el mapa de calor
 La representación gráfica permite observar de forma conjunta los patrones de expresión de los genes y comparar las variaciones entre los dos grupos. Además, permite observar las posibles similitudes y diferencias en la expresión génica.
 
 <img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/ef5dea82-25a0-4138-a0f6-f5fbad028c25" />
+
 *Figura 1. Mapa de calor (heatmap) para la matriz con corrección de longitud.*
 
 <img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/44603125-9e5f-4570-839c-890f9cc6490c" />
+
 *Figura 2. Mapa de calor (heatmap) para la matriz sin corrección de longitud*
 
 <img width="700" height="520" alt="image" src="https://github.com/user-attachments/assets/62d6b5c3-1513-4828-a8eb-58b3893cab26" />
+
 *Fitura 3. Mapa de calor (heatmap) para la matriz1*
 
 <img width="948" height="518" alt="vsd" src="https://github.com/user-attachments/assets/4f999bd7-07d8-4ddb-90cb-fa452e7e7cd8" />
+
 *Figura 4. Mapa de calor (heatmap) para los genes diferencialmente expresados*
 
 
