@@ -46,7 +46,7 @@ Ambos métodos mostraron resultados muy similares en cuanto a la magnitud y dire
 | *UBR2* | +1,420 | 3,82E-10 | +1,416 | 1,78E-11 |
 
 
-*Tabla 1. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 2 (obtenida mediante cuantificación de lecturas emparejadas) con corrección por longitud efectiva. Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, meintras que los negativos indican menor expresión.*
+*Tabla 1. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 2 (obtenida mediante cuantificación de lecturas emparejadas) con corrección por longitud efectiva. Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, mientras que los negativos indican menor expresión.*
 
 - **Matriz 2 sin corrección por longitud.** Ambos métodos identificaron dos genes diferencialmente expresados: ***MC4R***, con mayor expresión en Obeso2, y ***LEPR***, con menor expresión en Obeso2 respecto a Obeso1. Otros genes presentaron significación estadística, pero no alcanzaron el umbral de magnitud de cambio establecido.
 
@@ -55,7 +55,7 @@ Ambos métodos mostraron resultados muy similares en cuanto a la magnitud y dire
 | *LEPR* | -2,070 | 2,46E-13 | -2,060 | 7,71E-16 |
 | *MC4R* | +2,807 | 1,90E-12 | +2,788 | 3,26E-20 |
 
-*Tabla 2. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 2 (obtenida mediante cuantificación de lecturas emparejadas) sin corrección por longitud efectiva. Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, meintras que los negativos indican menor expresión.*
+*Tabla 2. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 2 (obtenida mediante cuantificación de lecturas emparejadas) sin corrección por longitud efectiva. Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, mientras que los negativos indican menor expresión.*
 
 
 - **Matriz 1.** Se identificaron los mismos dos genes diferencialmente expresados, ***MC4R***, con mayor expresión en Obeso2, y ***LEPR***, con menor expresión en Obeso2. Los resultados fueron concordantes entre DESeq2 y edgeR.
@@ -65,7 +65,7 @@ Ambos métodos mostraron resultados muy similares en cuanto a la magnitud y dire
 | *LEPR* | -2,064 | 2,67E-10 | -2,059 | 6,04E-12 |
 | *MC4R* | +2,790 | 1,53E-14 | +2,780 | 1,73E-39 |
 
-*Tabla 3. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 1 (obtenida mediante cuantificación de lecturas individuales, sin emparejamiento previo). Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, meintras que los negativos indican menor expresión.*
+*Tabla 3. Genes diferencialmente expresados identificados mediante DESeq2 y edgeR en la matriz 1 (obtenida mediante cuantificación de lecturas individuales, sin emparejamiento previo). Se muestran los valores de log2FC y significación estadística ajustada (padj y FDR) para cada método. Se consideran genes diferencialmente expresados aquellos con padj/FDR < 0,05 y |log2FC| > 1. Los valores positivos indican mayor expresión en Obeso2 respecto a Obeso1, mientras que los negativos indican menor expresión.*
 
 
 En conjunto, ambos métodos mostraron una elevada concordancia en los tres análisis, coincidiendo tanto en los genes identificados como en la dirección y magnitud aproximada de los cambios de expresión. En los análisis de la matriz 1 (lecturas individuales) y de la matriz 2 (lecturas emparejadas) sin corrección por longitud, se identificaron dos genes diferencialmente expresados (*MC4R* y *LEPR*). Sin embargo, al aplicar la corrección por longitud a la matriz 2, el número de genes seleccionados aumentó a cuatro, incorporándose *FTO* y *UBR2*.
